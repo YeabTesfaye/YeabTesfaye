@@ -1,4 +1,4 @@
-# Hi, I'm Yeabsera (Yeab) Tesefaye 👋🏻
+# Hi, I'm Yeabisera (Yeab) Tesefaye 👋🏻
 
 <p align="left">
   A Full-Stack Developer building production-grade web applications with Next.js and FastAPI. Alongside full-stack work, I conduct authorized penetration testing and am expanding into AI engineering, building LLM-based systems and multi-agent architectures.
