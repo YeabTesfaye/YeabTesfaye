@@ -13,20 +13,30 @@
 ---
 
 ### 🔭 What I'm working on
+
 - Building full-stack applications for local and international clients as a freelance developer
-- Authoring adversarial evaluation tasks for top-tier LLMs (Claude, GPT, Gemini) to expose reliability and correctness failures
-- Conducting authorized penetration tests on production systems, including IAM and identity platforms
-- Transitioning deeper into AI engineering: RAG pipelines, multi-agent systems, and LLM evaluation
+- Conducting authorized penetration tests on production systems, including web applications and identity platforms
+- Building AI-powered applications, RAG pipelines, and multi-agent systems
+- Transitioning deeper into AI engineering: LLM integration, retrieval evaluation, and prompt engineering
 
 ### 🛠️ Core Stack
+
 - **Frontend:** Next.js (App Router), React, TypeScript, Tailwind CSS, shadcn/ui
-- **Backend:** FastAPI, Python, Node.js, SQLAlchemy (async)
+- **Backend:** FastAPI, Python, Node.js
 - **Databases:** PostgreSQL, Prisma, MongoDB, Redis
-- **AI/ML:** LLM integration, RAG, CrewAI multi-agent systems, prompt engineering
-- **Security:** Web app penetration testing, vulnerability analysis, reporting
+- **AI/ML:** LLM integration, RAG, multi-agent systems, prompt engineering
+- **Security:** Web/API penetration testing, vulnerability analysis, reporting
 - **Tools:** Docker, Git, Linux
 
+### 💼 Featured Projects
+
+- **Distributed Job Processing System** — production-oriented platform exploring queues, concurrency, retries, idempotency, worker coordination, and failure handling
+- **Production SaaS Platform** — multi-tenant application with authentication, authorization, background jobs, audit logging, PostgreSQL, Redis, Docker, testing, and CI/CD
+- **Application Security Platform** — authorized security testing and vulnerability management platform focused on web/API security assessment and professional reporting
+- **AI Knowledge Platform** — production-oriented RAG system with retrieval evaluation, citations, observability, access control, and prompt-injection defenses
+
 ### 📫 Reach me
+
 - LinkedIn: [linkedin.com/in/yeab-tesefaye](https://www.linkedin.com/in/yeab-tesefaye)
 
 ---
