@@ -1,8 +1,6 @@
-# Hi, I'm Yeabisera (Yeab) Tesefaye 👋🏻
+# Hi, I'm Yeabisera (Yeab) Tesfaye 👋🏻
 
-<p align="left">
-  A Full-Stack Developer building production-grade web applications with Next.js and FastAPI. Alongside full-stack work, I conduct authorized penetration testing and am expanding into AI engineering, building LLM-based systems and multi-agent architectures.
-</p>
+I test web apps, APIs and AI agents the way an attacker would, then fix what I find in code. By day I'm a senior cyber security analyst; I also build full-stack and mobile apps with TypeScript, Python, Go and React Native.
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -12,28 +10,28 @@
 
 ---
 
+### ⭐ Featured projects
+
+| Project | What it shows |
+| --- | --- |
+| [crapi-pentest-report](https://github.com/YeabTesfaye/crapi-pentest-report) | A full sample API penetration test report on OWASP crAPI: 12 findings with CVSS scores, evidence, proof-of-concept scripts and code-level fixes |
+| [vulnagent](https://github.com/YeabTesfaye/vulnagent) | A deliberately vulnerable AI support agent: five LLM attacks reproduced, defended in code and retested, including on a real local model |
+| [pipewarden](https://github.com/YeabTesfaye/pipewarden) | A CI/CD security gate that scans secrets, code, dependencies, containers and the running app, then gives one clear pass or fail |
+| [ledgerly](https://github.com/YeabTesfaye/ledgerly) | A shared expense app with React Native (Expo) and a Go API, with security mapped to OWASP MASVS |
+
 ### 🔭 What I'm working on
 
-- Building full-stack applications for local and international clients as a freelance developer
-- Conducting authorized penetration tests on production systems, including web applications and identity platforms
-- Building AI-powered applications, RAG pipelines, and multi-agent systems
-- Transitioning deeper into AI engineering: LLM integration, retrieval evaluation, and prompt engineering
+- Security reviews of AI agents, APIs and AI-built web apps
+- Mobile and backend development with React Native and Go
 
 ### 🛠️ Core Stack
 
-- **Frontend:** Next.js (App Router), React, TypeScript, Tailwind CSS, shadcn/ui
-- **Backend:** FastAPI, Python, Node.js
+- **Frontend and mobile:** Next.js (App Router), React, React Native (Expo), TypeScript, Tailwind CSS, shadcn/ui
+- **Backend:** FastAPI, Python, Node.js, Go
 - **Databases:** PostgreSQL, Prisma, MongoDB, Redis
 - **AI/ML:** LLM integration, RAG, multi-agent systems, prompt engineering
-- **Security:** Web/API penetration testing, vulnerability analysis, reporting
+- **Security:** Web, API and AI agent penetration testing, code review, Semgrep, Burp Suite, reporting
 - **Tools:** Docker, Git, Linux
-
-### 💼 Featured Projects
-
-- **Distributed Job Processing System** — production-oriented platform exploring queues, concurrency, retries, idempotency, worker coordination, and failure handling
-- **Production SaaS Platform** — multi-tenant application with authentication, authorization, background jobs, audit logging, PostgreSQL, Redis, Docker, testing, and CI/CD
-- **Application Security Platform** — authorized security testing and vulnerability management platform focused on web/API security assessment and professional reporting
-- **AI Knowledge Platform** — production-oriented RAG system with retrieval evaluation, citations, observability, access control, and prompt-injection defenses
 
 ### 📫 Reach me
 
