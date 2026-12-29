@@ -19,7 +19,7 @@ I test web apps, APIs and AI agents the way an attacker would, then fix what I f
 | [pipewarden](https://github.com/YeabTesfaye/pipewarden) | A CI/CD security gate that scans secrets, code, dependencies, containers and the running app, then gives one clear pass or fail |
 | [ledgerly](https://github.com/YeabTesfaye/ledgerly) | A shared expense app with React Native (Expo) and a Go API, with security mapped to OWASP MASVS |
 
-### 🔭 What I'm working on
+### 🔭 What I do
 
 - Security reviews of AI agents, APIs and AI-built web apps
 - Mobile and backend development with React Native and Go
