@@ -1,4 +1,4 @@
-# Hi, I'm Yeabisera (Yeab) Tesfaye 👋🏻
+# Hi, I'm Yeabisera (Yeab) Tesefaye 👋🏻
 
 I test web apps, APIs and AI agents the way an attacker would, then fix what I find in code. By day I'm a senior cyber security analyst; I also build full-stack and mobile apps with TypeScript, Python, Go and React Native.
 
