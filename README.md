@@ -14,6 +14,7 @@ I test web apps, APIs and AI agents the way an attacker would, then fix what I f
 
 | Project | What it shows |
 | --- | --- |
+| [stockpilot](https://github.com/YeabTesfaye/stockpilot) | An inventory app where one company could reach another's data in 117 of 117 attempts: fixed with Postgres row-level security and retested at 0 of 117, with the tests running in CI |
 | [crapi-pentest-report](https://github.com/YeabTesfaye/crapi-pentest-report) | A full sample API penetration test report on OWASP crAPI: 12 findings with CVSS scores, evidence, proof-of-concept scripts and code-level fixes |
 | [vulnagent](https://github.com/YeabTesfaye/vulnagent) | A deliberately vulnerable AI support agent: five LLM attacks reproduced, defended in code and retested, including on a real local model |
 | [pipewarden](https://github.com/YeabTesfaye/pipewarden) | A CI/CD security gate that scans secrets, code, dependencies, containers and the running app, then gives one clear pass or fail |
@@ -35,6 +36,7 @@ I test web apps, APIs and AI agents the way an attacker would, then fix what I f
 
 ### 📫 Reach me
 
+- Email: [hereisyeab@gmail.com](mailto:hereisyeab@gmail.com)
 - LinkedIn: [linkedin.com/in/yeab-tesefaye](https://www.linkedin.com/in/yeab-tesefaye)
 
 ---
