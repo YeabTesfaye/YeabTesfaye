@@ -1,54 +1,75 @@
-# Hi, I'm Yeabisera (Yeab) Tesefaye 👋🏻
-
-I test web apps, APIs and AI agents the way an attacker would, then fix what I find in code. By day I'm a senior cyber security analyst; I also build full-stack and mobile apps with TypeScript, Python, Go and React Native.
-
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,py,nextjs,react,fastapi,nodejs,tailwind,postgres,prisma,mongodb,redis,docker,git,github,linux,vercel" />
+  <a href="https://github.com/YeabTesfaye/stockpilot">
+    <img src="./assets/header.svg" width="100%" alt="Yeabisera Tesefaye, application security for web, API and AI agents. I break in, I prove it, then I fix it in code. StockPilot: 117 of 117 attacks got in, and after the fix 0 of 117." />
   </a>
 </p>
 
----
-
-### ⭐ Featured projects
-
-| Project | What it shows |
-| --- | --- |
-| [stockpilot](https://github.com/YeabTesfaye/stockpilot) | An inventory app where one company could reach another's data in 117 of 117 attempts: fixed with Postgres row-level security and retested at 0 of 117, with the tests running in CI |
-| [crapi-pentest-report](https://github.com/YeabTesfaye/crapi-pentest-report) | A full sample API penetration test report on OWASP crAPI: 12 findings with CVSS scores, evidence, proof-of-concept scripts and code-level fixes |
-| [vulnagent](https://github.com/YeabTesfaye/vulnagent) | A deliberately vulnerable AI support agent: five LLM attacks reproduced, defended in code and retested, including on a real local model |
-| [pipewarden](https://github.com/YeabTesfaye/pipewarden) | A CI/CD security gate that scans secrets, code, dependencies, containers and the running app, then gives one clear pass or fail |
-| [ledgerly](https://github.com/YeabTesfaye/ledgerly) | A shared expense app with React Native (Expo) and a Go API, with security mapped to OWASP MASVS |
-
-### 🔭 What I do
-
-- Security reviews of AI agents, APIs and AI-built web apps
-- Mobile and backend development with React Native and Go
-
-### 🛠️ Core Stack
-
-- **Frontend and mobile:** Next.js (App Router), React, React Native (Expo), TypeScript, Tailwind CSS, shadcn/ui
-- **Backend:** FastAPI, Python, Node.js, Go
-- **Databases:** PostgreSQL, Prisma, MongoDB, Redis
-- **AI/ML:** LLM integration, RAG, multi-agent systems, prompt engineering
-- **Security:** Web, API and AI agent penetration testing, code review, Semgrep, Burp Suite, reporting
-- **Tools:** Docker, Git, Linux
-
-### 📫 Reach me
-
-- Email: [hereisyeab@gmail.com](mailto:hereisyeab@gmail.com)
-- LinkedIn: [linkedin.com/in/yeab-tesefaye](https://www.linkedin.com/in/yeab-tesefaye)
-
----
-
 <p align="center">
-  <img src="https://github-readme-stats-sigma-pink.vercel.app/api?username=yeabTesfaye&show_icons=true&theme=default&hide_border=true&count_private=true" alt="Yeab's GitHub stats" />
+  <a href="mailto:hereisyeab@gmail.com"><img src="./assets/email.svg" height="44" alt="Email hereisyeab@gmail.com" /></a>
+  <a href="https://www.linkedin.com/in/yeab-tesefaye"><img src="./assets/linkedin.svg" height="44" alt="LinkedIn" /></a>
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=yeabTesfaye&theme=default&hide_border=true" alt="Yeab's GitHub streak" />
-</p>
+Hi, I'm Yeab 👋🏽 By day I'm a senior cyber security analyst in Addis Ababa. I also build full-stack and mobile apps, so when I find a hole, I can write the fix.
 
-<p align="center">
-  <img src="https://github-readme-stats-sigma-pink.vercel.app/api/top-langs/?username=yeabTesfaye&layout=compact&hide_border=true" alt="Top Languages" />
+Those dots are real. Each one is an attempt by one company to reach another company's data in [StockPilot](https://github.com/YeabTesfaye/stockpilot), my own test app.
+
+## 🗂️ Case files
+
+| Target | How it broke | How it ended |
+| --- | --- | --- |
+| [**stockpilot**](https://github.com/YeabTesfaye/stockpilot)<br>Inventory app | One company could reach another's data, **117 of 117** tries | Postgres row-level security. Retested: **0 of 117** |
+| [**vulnagent**](https://github.com/YeabTesfaye/vulnagent)<br>AI support agent | **5** LLM attacks reproduced, including on a real local model | Defended in code, then attacked again |
+| [**crapi-pentest-report**](https://github.com/YeabTesfaye/crapi-pentest-report)<br>OWASP crAPI | **12** API findings, each with a CVSS score and exploit script | A full client-style report with code-level fixes |
+
+**And two I built:** [**pipewarden**](https://github.com/YeabTesfaye/pipewarden) runs 6 security checks in CI and gives one clear pass or fail. [**ledgerly**](https://github.com/YeabTesfaye/ledgerly) is a shared expense app in React Native and Go, with its security mapped to OWASP MASVS.
+
+## 🐛 Can you spot the bug?
+
+You have to be logged in to call this. So what's wrong with it?
+
+```python
+@app.get("/invoices/{invoice_id}")
+def get_invoice(
+    invoice_id: int,
+    user: User = Depends(current_user),
+    db: Session = Depends(get_db),
+):
+    return db.get(Invoice, invoice_id)
+```
+
+<details>
+<summary><b>Show the attack and the fix</b></summary>
+
+<br>
+
+It checks **who you are**, but never **what you own**. Log in, change `/invoices/41` to `/invoices/42`, and you're reading someone else's invoice. This is broken object level authorization, number 1 in the OWASP API Security Top 10.
+
+```python
+    invoice = db.scalar(
+        select(Invoice).where(
+            Invoice.id == invoice_id,
+            Invoice.company_id == user.company_id,
+        )
+    )
+    if invoice is None:
+        raise HTTPException(status_code=404)
+    return invoice
+```
+
+It returns 404, not 403, so an attacker can't learn which invoices exist.
+
+Found it before you clicked? [Say hi](mailto:hereisyeab@gmail.com?subject=I%20found%20the%20bug), we'll get along.
+
+</details>
+
+## 🧰 Toolbox
+
+**Break:** Burp Suite, Semgrep, OWASP ZAP, Trivy, gitleaks
+
+**Build:**
+
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,py,go,nextjs,react,fastapi,nodejs,tailwind,postgres,redis,docker,githubactions,linux" alt="TypeScript, Python, Go, Next.js, React, FastAPI, Node.js, Tailwind, PostgreSQL, Redis, Docker, GitHub Actions, Linux" />
+  </a>
 </p>
